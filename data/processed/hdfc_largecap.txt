@@ -3,7 +3,7 @@ Equity
 Large Cap
 Very High Risk
 3Y annualised
-+0.21%
++0.25%
 1D
 1M
 6M
@@ -11,7 +11,7 @@ Very High Risk
 3Y
 5Y
 All
-**NAV**: ₹1,289.73
+**NAV**: ₹1,294.67
 **Min. for SIP**: ₹100
 **Fund size (AUM)**: ₹37,466.30 Cr
 **Expense ratio**: 1.00%
@@ -28,20 +28,20 @@ Historic returns
 Returns
 1 year
 ₹1,200
-₹1,273
-+6.08%
+₹1,276
++6.33%
 3 years
 ₹3,600
-₹3,892
-+8.11%
+₹3,902
++8.39%
 5 years
 ₹6,000
-₹7,766
-+29.43%
+₹7,783
++29.72%
 10 years
 ₹12,000
-₹23,565
-+96.38%
+₹23,615
++96.79%
 Holdings (48)
 Name
 Sector
@@ -261,8 +261,8 @@ Name
 All
 Fund returns
 +8.6%
-+12.5%
-+13.6%
++12.2%
++13.4%
 +13.2%
 Category average (Equity Large Cap)
 +10.8%
@@ -270,7 +270,7 @@ Category average (Equity Large Cap)
 +13.9%
 +13.2%
 Rank (Equity Large Cap)
-54
+55
 10
 14
 --
@@ -297,24 +297,24 @@ Name
 3Y
 Fund Size(Cr)
 Invesco India Large Cap Fund Direct Growth
-+9.11%
++11.01%
 +14.75%
 2,358.89
 Bandhan Large Cap Fund Direct Growth
-+6.31%
-+13.73%
++7.72%
++13.58%
 2,134.77
 Nippon India Large Cap Fund Direct Growth
-+2.82%
-+12.01%
-52,108.86
++3.80%
++11.92%
+59,236.23
 DSP Large Cap Fund Direct Growth
-+1.29%
-+11.49%
-6,792.75
++2.32%
++11.52%
+7,740.28
 HDFC Large Cap Fund Direct Growth
-+0.96%
-+8.60%
++2.23%
++8.55%
 37,466.30
 Compare
 Fund management
@@ -331,15 +331,51 @@ Also manages these schemes
 HDFC Large Cap Fund Direct Growth
 HDFC Business Cycle Fund Direct Growth
 HDFC Defence Fund Direct Growth
-DM
-Dhruv Muchhal
-Jun 2023
+BK
+Bhagyesh Kagalkar
+Aug 2026
 - Present
 View details
 Education
-Mr. Dhruv has done B.Com, CA and CFA
+Mr. Kagalkar is a B.E. (Production) and MMS (Finance)
 Experience
-Prior to joining HDFC MF,he has worked with Motilal Oswal Financial Services Ltd., Goldman Sachs, CRISIL Global Research & Analytics and Deloitte Haskins & Sells
+Prior to joining HDFC Asset Management Company Limited, he has worked with Dolat Capital Markets Ltd., India Infoline Ltd., Sun Engineering Ltd., Al Ahlia Portfolio Securities Co., IIT Investrust.
+Also manages these schemes
+HDFC Flexi Cap Direct Plan Growth
+HDFC Focused Fund Direct Growth
+HDFC Infrastructure Fund Direct Growth
+HDFC Conservative Hybrid Fund Direct Growth
+HDFC Mid Cap Fund Direct Growth
+HDFC Equity Savings Direct Plan Growth
+HDFC Multi Asset Allocation Fund Direct Growth
+HDFC Aggressive Hybrid Fund Direct Plan Growth
+HDFC Large Cap Fund Direct Growth
+HDFC Large & Mid Cap Fund Direct Growth
+HDFC Small Cap Fund Direct Growth
+HDFC Dividend Yield Fund Direct Growth
+HDFC Housing Opportunities Fund Direct Growth
+HDFC Multi Asset Active FoF Direct Growth
+HDFC Banking & Financial Services Fund Direct Growth
+HDFC Multi Cap Fund Direct Growth
+HDFC Business Cycle Fund Direct Growth
+HDFC MNC Fund Direct Growth
+HDFC Defence Fund Direct Growth
+HDFC Consumption Fund Direct Growth
+HDFC Transportation and Logistics Fund Direct Growth
+HDFC Technology Fund Direct Growth
+HDFC Pharma And Healthcare Fund Direct Growth
+HDFC Manufacturing Fund Direct Growth
+HDFC Innovation Fund Direct Growth
+HDFC Gold Silver Passive FoF Direct Growth
+GA
+Gopal Agrawal
+Aug 2026
+- Present
+View details
+Education
+Mr.Agrawal is a  B.E and MBM.
+Experience
+Prior to joining HDFC Mutual Fund he has worked with DSP Mutual Fund, Tata AMC, Mirae Asset Mutual Fund ,SBI Mutual Fund, Kotak Securities, HDFC Securities, IDBI Capital, UTI Securities and IPCL.
 Also manages these schemes
 HDFC Flexi Cap Direct Plan Growth
 HDFC Value Fund Direct Plan Growth
@@ -360,14 +396,20 @@ HDFC Aggressive Hybrid Fund Direct Plan Growth
 HDFC Short Term Fund Direct Plan Growth
 HDFC ELSS Tax Saver Fund Direct Plan Growth
 HDFC Large Cap Fund Direct Growth
+H SIF Hybrid Long Short Fund Direct Growth
+H SIF Equity Ex Top 100 Long Short Fund Direct Growth
 HDFC Credit Risk Fund Direct Growth
 HDFC Banking and PSU Debt Fund Direct Growth
 HDFC Arbitrage Fund Direct Growth
 HDFC Large & Mid Cap Fund Direct Growth
+HDFC Small Cap Fund Direct Growth
 HDFC Ultra Short Term Fund Direct Growth
 HDFC Liquid Direct Plan Growth
-HDFC Overnight Fund Direct Growth
 HDFC Money Market Fund Direct Growth
+HDFC Retirement Fund Equity Plan Direct Growth
+HDFC Retirement Fund Hybrid Equity Plan Direct Growth
+HDFC Retirement Fund Hybrid Debt Plan Direct Growth
+HDFC Dividend Yield Fund Direct Growth
 HDFC Housing Opportunities Fund Direct Growth
 HDFC Banking & Financial Services Fund Direct Growth
 HDFC Multi Cap Fund Direct Growth
@@ -384,7 +426,7 @@ HDFC Children's Fund Direct Plan
 HDFC Innovation Fund Direct Growth
 About HDFC Large Cap Fund Direct Growth
 HDFC Large Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Rahul Baijal is the Current Fund Manager of HDFC Large Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹9,3
-HDFC Large Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Rahul Baijal is the Current Fund Manager of HDFC Large Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹9,33,671 Cr and the Latest NAV as of 07 Dec 2026 is ₹1,289.73.
+HDFC Large Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Rahul Baijal is the Current Fund Manager of HDFC Large Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹9,33,671 Cr and the Latest NAV as of 09 Dec 2026 is ₹1,294.67.
 The HDFC Large Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1% if redeemed within 1 year
 ...Read more
 Investment Objective
@@ -421,13 +463,13 @@ Address
 7th Floor, Tower II, Rayala Towers, 158, Anna Salai,
 Recently viewed
 HDFC Gold ETF Fund of Fund Direct Plan Growth
-+25.98%
++25.92%
 3Y
 HDFC Small Cap Fund Direct Growth
-+7.60%
++7.92%
 3Y
 HDFC Mid Cap Fund Direct Growth
-+14.23%
++14.39%
 3Y
 FAQs
 How to Invest in HDFC Large Cap Fund Direct Growth?
@@ -440,16 +482,16 @@ and take a few minutes to complete
 Once you are done with that, you can start investing in HDFC Large Cap Fund Direct Growth as SIP or lumpsum as per your
 investment objective and risk tolerance
 What kind of returns does HDFC Large Cap Fund Direct Growth provide?
-The HDFC Large Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 13.20% since its inception.
+The HDFC Large Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 13.22% since its inception.
 How much expense ratio is charged by HDFC Large Cap Fund Direct Growth?
 The term
 **Expense ratio**: used for HDFC Large Cap Fund Direct Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of HDFC Large Cap Fund Direct Growth is 1.00% as of 08 Dec 2026...
+The Expense Ratio of HDFC Large Cap Fund Direct Growth is 1.00% as of 09 Dec 2026...
 What is the AUM of HDFC Large Cap Fund Direct Growth?
 The AUM, short for
 Assets Under Management
-of HDFC Large Cap Fund Direct Growth is ₹37,466.30Cr as of 08 Dec 2026.
+of HDFC Large Cap Fund Direct Growth is ₹37,466.30Cr as of 09 Dec 2026.
 How to Redeem HDFC Large Cap Fund Direct Growth?
 If you want to sell your HDFC Large Cap Fund Direct Growth holdings, go to your holding on the app or
 web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your
@@ -462,7 +504,7 @@ Lumpsum
 investment of HDFC Large Cap Fund Direct Growth based on
 your investment objective and risk tolerance.
 What is the NAV of HDFC Large Cap Fund Direct Growth?
-The NAV of HDFC Large Cap Fund Direct Growth is ₹1,289.73 as of 07 Dec 2026.
+The NAV of HDFC Large Cap Fund Direct Growth is ₹1,294.67 as of 09 Dec 2026.
 What is the PE and PB ratio of HDFC Large Cap Fund Direct Growth?
 The
 PE ratio
