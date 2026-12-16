@@ -4,7 +4,7 @@ Equity
 ELSS
 Very High Risk
 3Y annualised
-+0.69%
++0.08%
 1D
 1M
 6M
@@ -12,7 +12,7 @@ Very High Risk
 3Y
 5Y
 All
-**NAV**: ₹1,606.14
+**NAV**: ₹1,607.43
 **Min. for SIP**: ₹500
 **Fund size (AUM)**: ₹16,845.53 Cr
 **Expense ratio**: 1.18%
@@ -29,20 +29,20 @@ Historic returns
 Returns
 1 year
 ₹6,000
-₹6,461
-+7.68%
+₹6,456
++7.60%
 3 years
 ₹18,000
-₹20,143
-+11.91%
+₹20,146
++11.92%
 5 years
 ₹30,000
-₹42,408
-+41.36%
+₹42,388
++41.29%
 10 years
 ₹60,000
-₹1,32,910
-+121.52%
+₹1,32,839
++121.40%
 Holdings (62)
 Name
 Sector
@@ -317,9 +317,8 @@ Name
 10Y
 All
 Fund returns
-+12.3%
-+15.4%
-+14.2%
++11.6%
++15.7%
 +14.4%
 Category average (Equity ELSS)
 +10.9%
@@ -327,7 +326,7 @@ Category average (Equity ELSS)
 +14.6%
 +17.4%
 Rank (Equity ELSS)
-18
+17
 --
 Understand terms
 **Expense ratio**: A fee payable to a mutual fund house for managing your mutual fund investments.     It is the total percentage of a company's fund assets used for administrative, management, advertising, and other expenses.
@@ -417,7 +416,7 @@ HDFC Children's Fund Direct Plan
 HDFC Innovation Fund Direct Growth
 About HDFC ELSS Tax Saver Fund Direct Plan Growth
 HDFC ELSS Tax Saver Fund Direct Plan Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Amar Kalkundrikar is the Current Fund Manager of HDFC ELSS Tax Saver Fund Direct Plan Growth fund. The fund currently has an Asset Unde
-HDFC ELSS Tax Saver Fund Direct Plan Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Amar Kalkundrikar is the Current Fund Manager of HDFC ELSS Tax Saver Fund Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 14 Dec 2026 is ₹1,606.14.
+HDFC ELSS Tax Saver Fund Direct Plan Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Amar Kalkundrikar is the Current Fund Manager of HDFC ELSS Tax Saver Fund Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 15 Dec 2026 is ₹1,607.43.
 The HDFC ELSS Tax Saver Fund Direct Plan Growth is rated Very High risk. Minimum SIP Investment is set to ₹500. Minimum Lumpsum Investment is ₹500.
 ...Read more
 Investment Objective
@@ -454,16 +453,16 @@ Address
 7th Floor, Tower II, Rayala Towers, 158, Anna Salai,
 Recently viewed
 HDFC Large Cap Fund Direct Growth
-+8.64%
++7.90%
 3Y
 HDFC Gold ETF Fund of Fund Direct Plan Growth
-+25.96%
++24.96%
 3Y
 HDFC Small Cap Fund Direct Growth
-+7.46%
++6.61%
 3Y
 HDFC Mid Cap Fund Direct Growth
-+13.99%
++13.45%
 3Y
 FAQs
 How to Invest in HDFC ELSS Tax Saver Fund Direct Plan Growth?
@@ -481,11 +480,11 @@ How much expense ratio is charged by HDFC ELSS Tax Saver Fund Direct Plan Growth
 The term
 **Expense ratio**: used for HDFC ELSS Tax Saver Fund Direct Plan Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of HDFC ELSS Tax Saver Fund Direct Plan Growth is 1.18% as of 14 Dec 2026...
+The Expense Ratio of HDFC ELSS Tax Saver Fund Direct Plan Growth is 1.18% as of 16 Dec 2026...
 What is the AUM of HDFC ELSS Tax Saver Fund Direct Plan Growth?
 The AUM, short for
 Assets Under Management
-of HDFC ELSS Tax Saver Fund Direct Plan Growth is ₹16,845.53Cr as of 14 Dec 2026.
+of HDFC ELSS Tax Saver Fund Direct Plan Growth is ₹16,845.53Cr as of 16 Dec 2026.
 How to Redeem HDFC ELSS Tax Saver Fund Direct Plan Growth?
 If you want to sell your HDFC ELSS Tax Saver Fund Direct Plan Growth holdings, go to your holding on the app or
 web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your
@@ -498,7 +497,7 @@ Lumpsum
 investment of HDFC ELSS Tax Saver Fund Direct Plan Growth based on
 your investment objective and risk tolerance.
 What is the NAV of HDFC ELSS Tax Saver Fund Direct Plan Growth?
-The NAV of HDFC ELSS Tax Saver Fund Direct Plan Growth is ₹1,606.14 as of 14 Dec 2026.
+The NAV of HDFC ELSS Tax Saver Fund Direct Plan Growth is ₹1,607.43 as of 15 Dec 2026.
 What is the PE and PB ratio of HDFC ELSS Tax Saver Fund Direct Plan Growth?
 The
 PE ratio
@@ -552,7 +551,7 @@ Bonds
 Credit
 US Stocks
 © 2016-2026 Groww. All rights reserved.
-Version: 8.3.0
+Version: 8.3.2
 Share Market
 Indices
 F&O
