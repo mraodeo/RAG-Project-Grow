@@ -94,7 +94,7 @@ High Risk
 8
 9
 .
-8
+6
 0
 1
 2
@@ -105,7 +105,7 @@ High Risk
 7
 8
 9
-2
+5
 0
 1
 2
@@ -118,7 +118,7 @@ High Risk
 9
 %
 3Y annualised
--0.66%
++0.03%
 1D
 1M
 6M
@@ -126,8 +126,8 @@ High Risk
 3Y
 5Y
 All
-NAV: 18 Dec '26
-₹38.61
+NAV: 21 Dec '26
+₹38.62
 Min. for SIP
 --
 Fund size (AUM)
@@ -174,9 +174,9 @@ Name
 10Y
 All
 Fund returns
-+24.8%
-+19.4%
-+15.1%
++24.6%
++19.6%
++15.2%
 +9.4%
 Category average (Commodities Gold)
 +26.6%
@@ -184,9 +184,9 @@ Category average (Commodities Gold)
 +16.1%
 +11.4%
 Rank (Commodities Gold)
-8
 5
-4
+7
+2
 --
 Understand terms
 Expense ratio
@@ -306,7 +306,7 @@ HDFC BSE REITS and Commercial Real Estate Index Fund Direct Growth
 HDFC Nifty LargeMidcap250 Plus 8 13 Yr G Sec 70 30 Index Fund Direct Growth
 About HDFC Gold ETF Fund of Fund Direct Plan Growth
 HDFC Gold ETF Fund of Fund Direct Plan Growth is a Commodities Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Arun Agarwal is the Current Fund Manager of HDFC Gold ETF Fund of Fund Direct Plan Growth fund. The fund currently has an Asset
-HDFC Gold ETF Fund of Fund Direct Plan Growth is a Commodities Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Arun Agarwal is the Current Fund Manager of HDFC Gold ETF Fund of Fund Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 18 Dec 2026 is ₹38.61.
+HDFC Gold ETF Fund of Fund Direct Plan Growth is a Commodities Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Arun Agarwal is the Current Fund Manager of HDFC Gold ETF Fund of Fund Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 21 Dec 2026 is ₹38.62.
 The HDFC Gold ETF Fund of Fund Direct Plan Growth is rated High risk.   Exit load of 1%, if redeemed within 15 days.
 ...Read more
 Investment Objective
@@ -344,10 +344,10 @@ Address
 7th Floor, Tower II, Rayala Towers, 158, Anna Salai,
 Recently viewed
 HDFC Small Cap Fund Direct Growth
-+6.95%
++6.96%
 3Y
 HDFC Mid Cap Fund Direct Growth
-+13.60%
++13.99%
 3Y
 FAQs
 How to Invest in HDFC Gold ETF Fund of Fund Direct Plan Growth?
@@ -366,11 +366,11 @@ The term
 Expense Ratio
 used for HDFC Gold ETF Fund of Fund Direct Plan Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of HDFC Gold ETF Fund of Fund Direct Plan Growth is 0.20% as of 21 Dec 2026...
+The Expense Ratio of HDFC Gold ETF Fund of Fund Direct Plan Growth is 0.20% as of 22 Dec 2026...
 What is the AUM of HDFC Gold ETF Fund of Fund Direct Plan Growth?
 The AUM, short for
 Assets Under Management
-of HDFC Gold ETF Fund of Fund Direct Plan Growth is ₹10,098.54Cr as of 21 Dec 2026.
+of HDFC Gold ETF Fund of Fund Direct Plan Growth is ₹10,098.54Cr as of 22 Dec 2026.
 How to Redeem HDFC Gold ETF Fund of Fund Direct Plan Growth?
 If you want to sell your HDFC Gold ETF Fund of Fund Direct Plan Growth holdings, go to your holding on the app or
 web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your
@@ -383,7 +383,7 @@ Lumpsum
 investment of HDFC Gold ETF Fund of Fund Direct Plan Growth based on
 your investment objective and risk tolerance.
 What is the NAV of HDFC Gold ETF Fund of Fund Direct Plan Growth?
-The NAV of HDFC Gold ETF Fund of Fund Direct Plan Growth is ₹38.61 as of 18 Dec 2026.
+The NAV of HDFC Gold ETF Fund of Fund Direct Plan Growth is ₹38.62 as of 21 Dec 2026.
 What is the PE and PB ratio of HDFC Gold ETF Fund of Fund Direct Plan Growth?
 The
 PE ratio
