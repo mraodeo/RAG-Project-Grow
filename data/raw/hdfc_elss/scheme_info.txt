@@ -127,6 +127,131 @@ Very High Risk
 3Y annualised
 -1.12%
 1D
+Use left and right arrow keys to step through sampled data points.
+NAV by date, 3Y range
+Date
+NAV
+26 Dec 2023
+₹1,161.62
+14 Jan 2024
+₹1,198.59
+01 Feb 2024
+₹1,202.95
+20 Feb 2024
+₹1,237.17
+10 Mar 2024
+₹1,255.56
+30 Mar 2024
+₹1,244.13
+17 Apr 2024
+₹1,239.13
+07 May 2024
+₹1,272.89
+26 May 2024
+₹1,339.17
+12 Jun 2024
+₹1,372.19
+01 Jul 2024
+₹1,407.37
+21 Jul 2024
+₹1,437.12
+06 Aug 2024
+₹1,417.80
+26 Aug 2024
+₹1,467.84
+11 Sep 2024
+₹1,498.33
+30 Sep 2024
+₹1,519.13
+17 Oct 2024
+₹1,476.80
+06 Nov 2024
+₹1,450.11
+26 Nov 2024
+₹1,447.90
+15 Dec 2024
+₹1,473.94
+01 Jan 2025
+₹1,449.01
+20 Jan 2025
+₹1,376.00
+05 Feb 2025
+₹1,405.07
+24 Feb 2025
+₹1,349.93
+16 Mar 2025
+₹1,344.98
+02 Apr 2025
+₹1,402.64
+23 Apr 2025
+₹1,469.48
+13 May 2025
+₹1,484.32
+29 May 2025
+₹1,493.87
+17 Jun 2025
+₹1,504.47
+03 Jul 2025
+₹1,536.17
+22 Jul 2025
+₹1,532.57
+07 Aug 2025
+₹1,489.74
+28 Aug 2025
+₹1,510.41
+15 Sep 2025
+₹1,556.70
+05 Oct 2025
+₹1,548.92
+23 Oct 2025
+₹1,576.85
+12 Nov 2025
+₹1,574.99
+30 Nov 2025
+₹1,587.00
+17 Dec 2025
+₹1,560.67
+05 Jan 2026
+₹1,593.81
+26 Jan 2026
+₹1,533.46
+11 Feb 2026
+₹1,574.67
+03 Mar 2026
+₹1,498.57
+19 Mar 2026
+₹1,405.09
+09 Apr 2026
+₹1,468.60
+28 Apr 2026
+₹1,457.79
+18 May 2026
+₹1,432.78
+04 Jun 2026
+₹1,420.84
+23 Jun 2026
+₹1,475.46
+12 Jul 2026
+₹1,494.72
+29 Jul 2026
+₹1,506.55
+16 Aug 2026
+₹1,512.13
+02 Sep 2026
+₹1,492.90
+21 Sep 2026
+₹1,461.47
+11 Oct 2026
+₹1,405.46
+28 Oct 2026
+₹1,432.29
+17 Nov 2026
+₹1,549.19
+06 Dec 2026
+₹1,602.62
+23 Dec 2026
+₹1,564.88
+View chart data as table
 1M
 6M
 1Y
@@ -586,6 +711,9 @@ Website
 www.camsonline.com
 Address
 7th Floor, Tower II, Rayala Towers, 158, Anna Salai,
+Other plans in the same fund
+Name
+HDFC ELSS Tax Saver Fund Direct Plan IDCW
 Recently viewed
 HDFC Large Cap Fund Direct Growth
 +7.29%
@@ -616,11 +744,11 @@ The term
 Expense Ratio
 used for HDFC ELSS Tax Saver Fund Direct Plan Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of HDFC ELSS Tax Saver Fund Direct Plan Growth is 1.18% as of 26 Dec 2026...
+The Expense Ratio of HDFC ELSS Tax Saver Fund Direct Plan Growth is 1.18% as of 27 Dec 2026...
 What is the AUM of HDFC ELSS Tax Saver Fund Direct Plan Growth?
 The AUM, short for
 Assets Under Management
-of HDFC ELSS Tax Saver Fund Direct Plan Growth is ₹16,845.53Cr as of 26 Dec 2026.
+of HDFC ELSS Tax Saver Fund Direct Plan Growth is ₹16,845.53Cr as of 27 Dec 2026.
 How to Redeem HDFC ELSS Tax Saver Fund Direct Plan Growth?
 If you want to sell your HDFC ELSS Tax Saver Fund Direct Plan Growth holdings, go to your holding on the app or
 web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your
