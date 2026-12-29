@@ -113,7 +113,7 @@ Very High Risk
 9
 %
 3Y annualised
--0.86%
++0.47%
 1D
 1M
 6M
@@ -121,8 +121,8 @@ Very High Risk
 3Y
 5Y
 All
-NAV: 24 Dec '26
-₹1,272.42
+NAV: 28 Dec '26
+₹1,278.41
 Min. for SIP
 ₹100
 Fund size (AUM)
@@ -429,23 +429,23 @@ Name
 Fund Size(Cr)
 Select Invesco India Large Cap Fund Direct Growth to compare
 Invesco India Large Cap Fund Direct Growth
-+8.51%
-+13.02%
++9.35%
++12.55%
 2,355.46
 Select Bandhan Large Cap Fund Direct Growth to compare
 Bandhan Large Cap Fund Direct Growth
-+4.93%
-+11.79%
++5.69%
++11.41%
 2,473.86
 Select Nippon India Large Cap Fund Direct Growth to compare
 Nippon India Large Cap Fund Direct Growth
-+0.55%
-+10.37%
++1.39%
++9.96%
 59,236.23
 Select DSP Large Cap Fund Direct Growth to compare
 DSP Large Cap Fund Direct Growth
--0.91%
-+10.28%
+-0.43%
++9.71%
 7,740.28
 Select HDFC Large Cap Fund Direct Growth to compare
 HDFC Large Cap Fund Direct Growth
@@ -562,7 +562,7 @@ HDFC Children's Fund Direct Plan
 HDFC Innovation Fund Direct Growth
 About HDFC Large Cap Fund Direct Growth
 HDFC Large Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Rahul Baijal is the Current Fund Manager of HDFC Large Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,
-HDFC Large Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Rahul Baijal is the Current Fund Manager of HDFC Large Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 24 Dec 2026 is ₹1,272.42.
+HDFC Large Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Rahul Baijal is the Current Fund Manager of HDFC Large Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 28 Dec 2026 is ₹1,278.41.
 The HDFC Large Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1% if redeemed within 1 year
 ...Read more
 Investment Objective
@@ -625,11 +625,11 @@ The term
 Expense Ratio
 used for HDFC Large Cap Fund Direct Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of HDFC Large Cap Fund Direct Growth is 1.00% as of 28 Dec 2026...
+The Expense Ratio of HDFC Large Cap Fund Direct Growth is 1.00% as of 29 Dec 2026...
 What is the AUM of HDFC Large Cap Fund Direct Growth?
 The AUM, short for
 Assets Under Management
-of HDFC Large Cap Fund Direct Growth is ₹41,863.23Cr as of 28 Dec 2026.
+of HDFC Large Cap Fund Direct Growth is ₹41,863.23Cr as of 29 Dec 2026.
 How to Redeem HDFC Large Cap Fund Direct Growth?
 If you want to sell your HDFC Large Cap Fund Direct Growth holdings, go to your holding on the app or
 web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your
@@ -642,7 +642,7 @@ Lumpsum
 investment of HDFC Large Cap Fund Direct Growth based on
 your investment objective and risk tolerance.
 What is the NAV of HDFC Large Cap Fund Direct Growth?
-The NAV of HDFC Large Cap Fund Direct Growth is ₹1,272.42 as of 24 Dec 2026.
+The NAV of HDFC Large Cap Fund Direct Growth is ₹1,278.41 as of 28 Dec 2026.
 What is the PE and PB ratio of HDFC Large Cap Fund Direct Growth?
 The
 PE ratio
@@ -696,7 +696,7 @@ Bonds
 Credit
 US Stocks
 © 2016-2026 Groww. All rights reserved.
-Version: 8.3.4
+Version: 8.3.6
 Share Market
 Indices
 F&O
