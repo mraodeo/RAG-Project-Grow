@@ -3,7 +3,7 @@ Equity
 Small Cap
 Very High Risk
 3Y annualised
--0.23%
+-1.00%
 1D
 1M
 6M
@@ -11,7 +11,7 @@ Very High Risk
 3Y
 5Y
 All
-**NAV**: ₹154.59
+**NAV**: ₹153.04
 **Min. for SIP**: ₹100
 **Fund size (AUM)**: ₹40,825.89 Cr
 **Expense ratio**: 0.78%
@@ -28,20 +28,20 @@ Historic returns
 Returns
 1 year
 ₹1,200
-₹1,209
-+0.75%
+₹1,196
+-0.33%
 3 years
 ₹3,600
-₹3,705
-+2.92%
+₹3,661
++1.69%
 5 years
 ₹6,000
-₹7,781
-+29.68%
+₹7,684
++28.07%
 10 years
 ₹12,000
-₹28,495
-+137.46%
+₹28,134
++134.45%
 Holdings (90)
 Name
 Sector
@@ -49,7 +49,7 @@ Instruments
 Assets
 Repo
 Unspecified
-Repo
+Govt. Bond
 8.99%
 Firstsource Solutions Ltd
 Industrials
@@ -405,7 +405,7 @@ Equity
 0.04%
 Net Payables
 Unspecified
-Net Payables
+Payables (Due Out)
 -0.08%
 See All
 Minimum investments
@@ -428,10 +428,10 @@ Name
 10Y
 All
 Fund returns
-+6.4%
-+13.3%
-+18.1%
++5.7%
++13.0%
 +17.7%
++17.6%
 Category average (Equity Small Cap)
 +11.8%
 +15.8%
@@ -439,7 +439,7 @@ Category average (Equity Small Cap)
 +19.9%
 Rank (Equity Small Cap)
 35
-19
+16
 --
 Understand terms
 **Expense ratio**: A fee payable to a mutual fund house for managing your mutual fund investments.     It is the total percentage of a company's fund assets used for administrative, management, advertising, and other expenses.
@@ -466,28 +466,28 @@ Name
 Fund Size(Cr)
 Select Invesco India Small Cap Fund Direct Growth to compare
 Invesco India Small Cap Fund Direct Growth
-+28.74%
-+20.59%
++28.39%
++20.34%
 19,297.84
 Select ITI Small Cap Fund Direct Growth to compare
 ITI Small Cap Fund Direct Growth
-+25.69%
-+18.27%
++24.88%
++17.86%
 3,936.31
 Select Bandhan Small Cap Fund Direct Growth to compare
 Bandhan Small Cap Fund Direct Growth
-+9.80%
-+16.57%
++8.53%
++15.99%
 38,707.51
 Select Quant Small Cap Fund Direct Plan Growth to compare
 Quant Small Cap Fund Direct Plan Growth
-+12.52%
-+10.55%
++11.04%
++10.07%
 35,265.52
 Select Nippon India Small Cap Fund Direct Growth to compare
 Nippon India Small Cap Fund Direct Growth
-+10.16%
-+10.04%
++8.93%
++9.53%
 82,507.19
 Compare
 Fund management
@@ -614,7 +614,7 @@ HDFC Innovation Fund Direct Growth
 HDFC Gold Silver Passive FoF Direct Growth
 About HDFC Small Cap Fund Direct Growth
 HDFC Small Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Chirag Setalvad is the Current Fund Manager of HDFC Small Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹
-HDFC Small Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Chirag Setalvad is the Current Fund Manager of HDFC Small Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 29 Dec 2026 is ₹154.59.
+HDFC Small Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Chirag Setalvad is the Current Fund Manager of HDFC Small Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 30 Dec 2026 is ₹153.04.
 The HDFC Small Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1% if redeemed within 1 year
 ...Read more
 Investment Objective
@@ -651,7 +651,7 @@ Address
 7th Floor, Tower II, Rayala Towers, 158, Anna Salai,
 Recently viewed
 HDFC Mid Cap Fund Direct Growth
-+12.94%
++12.51%
 3Y
 FAQs
 How to Invest in HDFC Small Cap Fund Direct Growth?
@@ -664,16 +664,16 @@ and take a few minutes to complete
 Once you are done with that, you can start investing in HDFC Small Cap Fund Direct Growth as SIP or lumpsum as per your
 investment objective and risk tolerance
 What kind of returns does HDFC Small Cap Fund Direct Growth provide?
-The HDFC Small Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 17.66% since its inception.
+The HDFC Small Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 17.55% since its inception.
 How much expense ratio is charged by HDFC Small Cap Fund Direct Growth?
 The term
 **Expense ratio**: used for HDFC Small Cap Fund Direct Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of HDFC Small Cap Fund Direct Growth is 0.78% as of 30 Dec 2026...
+The Expense Ratio of HDFC Small Cap Fund Direct Growth is 0.78% as of 31 Dec 2026...
 What is the AUM of HDFC Small Cap Fund Direct Growth?
 The AUM, short for
 Assets Under Management
-of HDFC Small Cap Fund Direct Growth is ₹40,825.89Cr as of 30 Dec 2026.
+of HDFC Small Cap Fund Direct Growth is ₹40,825.89Cr as of 31 Dec 2026.
 How to Redeem HDFC Small Cap Fund Direct Growth?
 If you want to sell your HDFC Small Cap Fund Direct Growth holdings, go to your holding on the app or
 web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your
@@ -686,7 +686,7 @@ Lumpsum
 investment of HDFC Small Cap Fund Direct Growth based on
 your investment objective and risk tolerance.
 What is the NAV of HDFC Small Cap Fund Direct Growth?
-The NAV of HDFC Small Cap Fund Direct Growth is ₹154.59 as of 29 Dec 2026.
+The NAV of HDFC Small Cap Fund Direct Growth is ₹153.04 as of 30 Dec 2026.
 What is the PE and PB ratio of HDFC Small Cap Fund Direct Growth?
 The
 PE ratio
